@@ -103,27 +103,6 @@
     .xp p { margin: 0; color: var(--muted); max-width: 560px; }
     @media (max-width: 640px) { .xp li { grid-template-columns: 1fr; gap: 6px; } }
 
-    /* projects */
-    .projects { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-    .projects a {
-      display: grid; grid-template-columns: 60px 1fr auto; gap: 20px; align-items: start;
-      padding: 30px 0; border-bottom: 1px solid var(--line); text-decoration: none;
-      transition: padding .3s ease;
-    }
-    .projects a:hover { padding-left: 14px; }
-    .p-num { font-size: 13px; color: var(--muted); padding-top: 10px; font-variant-numeric: tabular-nums; }
-    .p-title { font-family: var(--serif); font-size: clamp(30px, 4.4vw, 44px); line-height: 1.05; margin: 0 0 10px; transition: color .2s; }
-    .projects a:hover .p-title { color: var(--accent); }
-    .p-desc { margin: 0 0 14px; color: var(--muted); max-width: 600px; }
-    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
-    .tags span { font-size: 12px; border: 1px solid var(--line); border-radius: 99px; padding: 3px 10px; color: var(--muted); }
-    .p-arrow { font-size: 26px; padding-top: 6px; transition: transform .3s ease; }
-    .projects a:hover .p-arrow { transform: translate(4px, -4px); color: var(--accent); }
-    @media (max-width: 640px) {
-      .projects a { grid-template-columns: 1fr auto; }
-      .p-num { display: none; }
-    }
-
     /* skills */
     .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
     .skills h3 { font-size: 13px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
@@ -165,7 +144,6 @@
     <div class="nav-links">
       <a href="#about"><span lang="en">About</span><span lang="tr">Hakkımda</span></a>
       <a href="#experience"><span lang="en">Experience</span><span lang="tr">Deneyim</span></a>
-      <a href="#projects"><span lang="en">Projects</span><span lang="tr">Projeler</span></a>
       <a href="#contact"><span lang="en">Contact</span><span lang="tr">İletişim</span></a>
       <button class="lang-btn" id="langBtn" type="button" aria-label="Switch language">TR</button>
     </div>
@@ -238,62 +216,16 @@
     </div>
   </section>
 
-  <section id="projects">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">03</span>
-        <h2><span lang="en">Selected projects</span><span lang="tr">Seçili projeler</span></h2>
-      </div>
-      <ul class="projects indent">
-        <li class="reveal">
-          <a href="https://jeodezik-donusturucu.vercel.app/" target="_blank" rel="noopener">
-            <span class="p-num">01</span>
-            <div>
-              <p class="p-title"><span lang="en">Geodetic angle converter</span><span lang="tr">Jeodezik açı dönüştürücü</span></p>
-              <p class="p-desc" lang="en">Real-time conversion between degree, grad, radian, NATO mil and DMS, plus bearing, deflection, zenith and arc-length calculations for surveying work.</p>
-              <p class="p-desc" lang="tr">Derece, grad, radyan, NATO mil ve DMS arasında anlık dönüşüm; ölçme işleri için semt, sapma, zenit ve yay uzunluğu hesapları.</p>
-              <div class="tags"><span>JavaScript</span><span>HTML/CSS</span><span>Vercel</span></div>
-            </div>
-            <span class="p-arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-        <li class="reveal">
-          <a href="https://bplaniymis.vercel.app" target="_blank" rel="noopener">
-            <span class="p-num">02</span>
-            <div>
-              <p class="p-title"><span lang="en">IELTS prep desk</span><span lang="tr">IELTS Hazırlık Masası</span></p>
-              <p class="p-desc" lang="en">An IELTS Academic study platform from A1 to Band 8+, focused on grammar, reading and writing. Runs fully in the browser, no account needed.</p>
-              <p class="p-desc" lang="tr">A1'den Band 8+'ya IELTS Academic hazırlık platformu. Grammar, Reading ve Writing odaklı; tamamen tarayıcıda çalışır, hesap gerekmez.</p>
-              <div class="tags"><span>React</span><span>Vite</span><span>Tailwind</span><span>pdf.js</span></div>
-            </div>
-            <span class="p-arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-        <li class="reveal">
-          <a href="https://github.com/EmirhanSaral1903" target="_blank" rel="noopener">
-            <span class="p-num">03</span>
-            <div>
-              <p class="p-title"><span lang="en">More on GitHub</span><span lang="tr">Daha fazlası GitHub'da</span></p>
-              <p class="p-desc" lang="en">Experiments, coursework and smaller tools.</p>
-              <p class="p-desc" lang="tr">Denemeler, ders projeleri ve küçük araçlar.</p>
-            </div>
-            <span class="p-arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-      </ul>
-    </div>
-  </section>
-
   <section id="skills">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-num">04</span>
+        <span class="sec-num">03</span>
         <h2><span lang="en">Toolkit</span><span lang="tr">Araçlar</span></h2>
       </div>
       <div class="skills indent">
         <div class="reveal">
           <h3><span lang="en">Languages</span><span lang="tr">Diller</span></h3>
-          <ul><li>C</li><li>Python</li><li>SQL</li><li>MATLAB</li><li>HTML / CSS</li></ul>
+          <ul><li>C</li><li>Python</li><li>SQL</li><li>Java</li><li>HTML / CSS</li></ul>
         </div>
         <div class="reveal">
           <h3><span lang="en">Geospatial</span><span lang="tr">Mekânsal</span></h3>
@@ -310,7 +242,7 @@
   <section id="contact">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-num">05</span>
+        <span class="sec-num">04</span>
         <h2><span lang="en">Contact</span><span lang="tr">İletişim</span></h2>
       </div>
       <div class="indent reveal">
