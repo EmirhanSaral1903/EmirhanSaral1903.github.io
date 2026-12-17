@@ -103,6 +103,18 @@
     .xp p { margin: 0; color: var(--muted); max-width: 560px; }
     @media (max-width: 640px) { .xp li { grid-template-columns: 1fr; gap: 6px; } }
 
+    /* projects */
+    .tech { font-size: 14px; color: var(--muted); padding-top: 6px; }
+    .xp h3 a { text-decoration: none; }
+    .xp h3 a:hover { color: var(--accent); }
+    .apps-title { font-family: var(--serif); font-weight: 400; font-size: 28px; line-height: 1.15; margin-top: 56px; margin-bottom: 12px; }
+    .apps { list-style: none; padding: 0; margin-top: 0; margin-bottom: 0; }
+    .apps li { display: grid; grid-template-columns: 220px 1fr auto; gap: 24px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+    .app-name { text-decoration: none; font-weight: 500; }
+    .app-name:hover { color: var(--accent); }
+    .app-desc, .app-code { color: var(--muted); }
+    @media (max-width: 640px) { .apps li { grid-template-columns: 1fr auto; gap: 2px 16px; } .app-desc { grid-column: 1 / -1; grid-row: 2; } }
+
     /* skills */
     .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
     .skills h3 { font-size: 13px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
@@ -144,6 +156,7 @@
     <div class="nav-links">
       <a href="#about"><span lang="en">About</span><span lang="tr">Hakkımda</span></a>
       <a href="#experience"><span lang="en">Experience</span><span lang="tr">Deneyim</span></a>
+      <a href="#projects"><span lang="en">Projects</span><span lang="tr">Projeler</span></a>
       <a href="#contact"><span lang="en">Contact</span><span lang="tr">İletişim</span></a>
       <button class="lang-btn" id="langBtn" type="button" aria-label="Switch language">TR</button>
     </div>
@@ -216,10 +229,85 @@
     </div>
   </section>
 
-  <section id="skills">
+  <section id="projects">
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="sec-num">03</span>
+        <h2><span lang="en">Projects</span><span lang="tr">Projeler</span></h2>
+      </div>
+      <ol class="xp indent">
+        <li class="reveal">
+          <span class="tech">Python · PyTorch</span>
+          <div>
+            <h3><a href="https://github.com/EmirhanSaral1903/ML" target="_blank" rel="noopener"><span lang="en">Machine Learning for Remote Sensing</span><span lang="tr">Uzaktan Algılamada Makine Öğrenmesi</span> ↗</a></h3>
+            <p lang="en">Mars crater detection, rover terrain segmentation and SAR flood mapping, each compared with a classical baseline.</p>
+            <p lang="tr">Mars krater tespiti, rover zemin segmentasyonu ve SAR ile sel haritalama; her biri klasik bir yöntemle karşılaştırıldı.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="tech">Python</span>
+          <div>
+            <h3><a href="https://github.com/EmirhanSaral1903/rockets" target="_blank" rel="noopener"><span lang="en">Rocket Landing Simulation</span><span lang="tr">Roket Dikey İniş Simülasyonu</span> ↗</a></h3>
+            <p lang="en">2D and 6-DOF landing under wind and sensor noise, comparing PID, convex optimization (G-FOLD) and reinforcement learning.</p>
+            <p lang="tr">Rüzgâr ve sensör gürültüsü altında 2D ve 6 serbestlik dereceli iniş; PID, konveks optimizasyon (G-FOLD) ve pekiştirmeli öğrenme karşılaştırması.</p>
+          </div>
+        </li>
+      </ol>
+      <h3 class="apps-title reveal"><span lang="en">Live apps</span><span lang="tr">Canlı uygulamalar</span></h3>
+      <ul class="apps">
+        <li class="reveal">
+          <a class="app-name" href="https://runway-ops-nu.vercel.app/" target="_blank" rel="noopener">Runway Ops ↗</a>
+          <span class="app-desc"><span lang="en">Active runway, wind and traffic for airports worldwide</span><span lang="tr">Dünya havalimanları için aktif pist, rüzgâr ve trafik</span></span>
+          <a class="app-code" href="https://github.com/EmirhanSaral1903/Runway-Ops" target="_blank" rel="noopener"><span lang="en">Code</span><span lang="tr">Kod</span></a>
+        </li>
+        <li class="reveal">
+          <a class="app-name" href="https://universe-blush-phi.vercel.app/" target="_blank" rel="noopener">Universe ↗</a>
+          <span class="app-desc"><span lang="en">3D map from the Solar System to the observable universe</span><span lang="tr">Güneş Sistemi'nden gözlemlenebilir evrene 3D harita</span></span>
+          <a class="app-code" href="https://github.com/EmirhanSaral1903/universe" target="_blank" rel="noopener"><span lang="en">Code</span><span lang="tr">Kod</span></a>
+        </li>
+        <li class="reveal">
+          <a class="app-name" href="https://global-project-xe8r.onrender.com/" target="_blank" rel="noopener">Interactive Globe ↗</a>
+          <span class="app-desc"><span lang="en">Country data, live satellites and Earth science layers</span><span lang="tr">Ülke verileri, canlı uydular ve yer bilimi katmanları</span></span>
+          <a class="app-code" href="https://github.com/EmirhanSaral1903/global_project" target="_blank" rel="noopener"><span lang="en">Code</span><span lang="tr">Kod</span></a>
+        </li>
+        <li class="reveal">
+          <a class="app-name" href="https://emirhansaral1903.github.io/enerji-sistemleri/" target="_blank" rel="noopener">Ay & Mars Enerji Atlası ↗</a>
+          <span class="app-desc"><span lang="en">Solar power potential on the Moon and Mars</span><span lang="tr">Ay ve Mars'ta güneş enerjisi potansiyeli</span></span>
+          <a class="app-code" href="https://github.com/EmirhanSaral1903/enerji-sistemleri" target="_blank" rel="noopener"><span lang="en">Code</span><span lang="tr">Kod</span></a>
+        </li>
+        <li class="reveal">
+          <a class="app-name" href="https://arazi-degerleme.streamlit.app/" target="_blank" rel="noopener">Arazi Değerleme ↗</a>
+          <span class="app-desc"><span lang="en">Multi-criteria land suitability from open data</span><span lang="tr">Açık veriyle çok kriterli arazi uygunluk analizi</span></span>
+          <a class="app-code" href="https://github.com/EmirhanSaral1903/arazi-degerleme" target="_blank" rel="noopener"><span lang="en">Code</span><span lang="tr">Kod</span></a>
+        </li>
+        <li class="reveal">
+          <a class="app-name" href="https://raceway.streamlit.app/" target="_blank" rel="noopener">Race ↗</a>
+          <span class="app-desc"><span lang="en">Racing line and lap time optimization</span><span lang="tr">Yarış çizgisi ve tur süresi optimizasyonu</span></span>
+          <a class="app-code" href="https://github.com/EmirhanSaral1903/race" target="_blank" rel="noopener"><span lang="en">Code</span><span lang="tr">Kod</span></a>
+        </li>
+        <li class="reveal">
+          <a class="app-name" href="https://asteroit-takip.streamlit.app" target="_blank" rel="noopener">Asteroit Takip ↗</a>
+          <span class="app-desc"><span lang="en">Near-Earth asteroids from NASA NeoWs</span><span lang="tr">NASA NeoWs verisiyle yakın asteroitler</span></span>
+          <a class="app-code" href="https://github.com/EmirhanSaral1903/astreoit-takip" target="_blank" rel="noopener"><span lang="en">Code</span><span lang="tr">Kod</span></a>
+        </li>
+        <li class="reveal">
+          <a class="app-name" href="https://emirhansaral1903.github.io/galaxy-photos/" target="_blank" rel="noopener">Uzay Galerisi ↗</a>
+          <span class="app-desc"><span lang="en">Search NASA, Webb and Hubble images</span><span lang="tr">NASA, Webb ve Hubble görsellerinde arama</span></span>
+          <a class="app-code" href="https://github.com/EmirhanSaral1903/galaxy-photos" target="_blank" rel="noopener"><span lang="en">Code</span><span lang="tr">Kod</span></a>
+        </li>
+        <li class="reveal">
+          <a class="app-name" href="/jeodezik-donusturucu/" target="_blank" rel="noopener">Jeodezik Dönüştürücü ↗</a>
+          <span class="app-desc"><span lang="en">Geodetic angle unit converter</span><span lang="tr">Jeodezik açı birimi dönüştürücü</span></span>
+          <a class="app-code" href="https://github.com/EmirhanSaral1903/EmirhanSaral1903.github.io/tree/main/jeodezik-donusturucu" target="_blank" rel="noopener"><span lang="en">Code</span><span lang="tr">Kod</span></a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">04</span>
         <h2><span lang="en">Toolkit</span><span lang="tr">Araçlar</span></h2>
       </div>
       <div class="skills indent">
@@ -242,7 +330,7 @@
   <section id="contact">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-num">04</span>
+        <span class="sec-num">05</span>
         <h2><span lang="en">Contact</span><span lang="tr">İletişim</span></h2>
       </div>
       <div class="indent reveal">
